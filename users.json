@@ -1,0 +1,22 @@
+[
+  {"id": 1, "name": "Aarav Mehta", "email": "aarav.mehta@example.com"},
+  {"id": 2, "name": "Priya Sharma", "email": "priya.sharma@example.com"},
+  {"id": 3, "name": "Rohit Verma", "email": "rohit.verma@mailservice.com"},
+  {"id": 4, "name": "Sneha Kulkarni", "email": "sneha.kulkarni@example.org"},
+  {"id": 5, "name": "Vikram Singh", "email": "vikram.singh@testmail.com"},
+  {"id": 6, "name": "Nisha Patel", "email": "nisha.patel@example.com"},
+  {"id": 7, "name": "Karan Gupta", "email": "karan.gupta@mailbox.com"},
+  {"id": 8, "name": "Maya Iyer", "email": "maya.iyer@example.net"},
+  {"id": 9, "name": "Siddharth Rao", "email": "siddharth.rao@inbox.com"},
+  {"id": 10, "name": "Anjali Nair", "email": "anjali.nair@example.com"},
+  {"id": 11, "name": "Dev Malhotra", "email": "dev.malhotra@mailservice.com"},
+  {"id": 12, "name": "Rhea Kapoor", "email": "rhea.kapoor@example.org"},
+  {"id": 13, "name": "Aditya Chawla", "email": "aditya.chawla@testmail.com"},
+  {"id": 14, "name": "Pooja Desai", "email": "pooja.desai@example.com"},
+  {"id": 15, "name": "Sameer Khan", "email": "sameer.khan@mailbox.com"},
+  {"id": 16, "name": "Isha Bhat", "email": "isha.bhat@example.net"},
+  {"id": 17, "name": "Arjun Roy", "email": "arjun.roy@inbox.com"},
+  {"id": 18, "name": "Tara Menon", "email": "tara.menon@example.com"},
+  {"id": 19, "name": "Rahul Bhardwaj", "email": "rahul.bhardwaj@mailservice.com"},
+  {"id": 20, "name": "Ekta Singh", "email": "ekta.singh@example.org"}
+]
